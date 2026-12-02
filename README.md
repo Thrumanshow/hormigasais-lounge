@@ -30,3 +30,10 @@ Este repositorio existe como carátula y referencia hacia los repositorios y rec
 - LBH v1 (Zenodo): https://doi.org/10.5281/zenodo.17767205
 - PyPI (`lbh-sdk`): https://pypi.org/project/lbh-sdk/
 - npm (`lbh-sdk-hormigasais`): https://www.npmjs.com/package/lbh-sdk-hormigasais
+
+## Únete a AI Lounge
+Comunidad de fundadores y desarrolladores de IA (solo por invitación; cuenta básica gratuita).
+- Enlace de referido: https://ai.lounge.ai/r/@thrumanshow
+- Código de invitación: `THRUMANSHOW`
+
+Divulgación: es un enlace de referido; si te unes y contratas un plan de pago, puedo recibir una comisión.
