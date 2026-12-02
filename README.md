@@ -2,6 +2,8 @@
 
 Vitrina de lectura y punto de enlace vinculado al perfil **@thrumanshow** y al ecosistema **HormigasAIS**.
 
+<a href="https://lounge.ai/@thrumanshow"><img src="https://lounge.ai/api/badge/thrumanshow" alt="Cristhiam Leonardo Hernández Quiñonez on AI Lounge" height="28"></a>
+
 ## Propósito
 Este repositorio existe como carátula y referencia hacia los repositorios y recursos publicados del proyecto, sin desarrollo activo ni exposición de secretos o datos locales.
 
